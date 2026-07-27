@@ -84,4 +84,5 @@ ax1.legend(lines + bars1, labels + labels1, loc='upper left', frameon=True, face
 
 plt.title("India GCC Talent Dynamics: Workforce Growth vs. Hiring Composition (FY15-FY26)", fontsize=14, fontweight='bold', pad=25)
 plt.tight_layout()
+plt.savefig("assets/indian_GCC_plot.png")
 plt.show()
